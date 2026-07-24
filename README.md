@@ -86,6 +86,6 @@ pip install pandas numpy yfinance
 
 ## 👨‍💻 Author
 
-**Kashish**
+Vikas Jha 
 
 GitHub: https://github.com/CosmicSG
